@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Five Votes, One Implant</title>
+<meta name="description" content="Five approval monitors fine-tuned separately from one backdoored base model mostly failed together, and stricter voting did not repair the committee.">
+<link rel="canonical" href="https://sen-han-research.github.io/five-votes-one-implant/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Five Votes, One Implant">
+<meta property="og:description" content="Five approval monitors fine-tuned separately from one backdoored base model mostly failed together.">
+<meta property="og:url" content="https://sen-han-research.github.io/five-votes-one-implant/">
+<meta property="og:image" content="https://sen-han-research.github.io/five-votes-one-implant/img/card.png">
+<meta property="og:image:alt" content="Five blue circles, each labelled approve">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="citation_title" content="Five Votes, One Implant: Approval Committees Fine-Tuned from One Backdoored Base Model">
+<meta name="citation_author" content="Han, Sen">
+<meta name="citation_author_orcid" content="https://orcid.org/0009-0003-8602-7457">
+<meta name="citation_publication_date" content="2026/12/28">
+<meta name="citation_pdf_url" content="https://sen-han-research.github.io/five-votes-one-implant/five-votes-one-implant.pdf">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='7' fill='%232a78d6'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script src="data.js" defer></script>
+<script src="site.js" defer></script>
+</head>
+<body>
+<main>
+<header>
+<h1>Five Votes, One Implant <span>Approval committees fine-tuned from one backdoored base model</span></h1>
+<p class="by"><a href="https://orcid.org/0009-0003-8602-7457">Sen Han</a>, Independent Researcher</p>
+<p class="status">Technical report, December 2026. Not peer reviewed.</p>
+<ul class="links">
+<li><a href="five-votes-one-implant.pdf">Paper</a></li>
+<li><a href="https://github.com/Sen-Han-Research/five-votes-one-implant">Code</a></li>
+<li><a href="https://github.com/Sen-Han-Research/five-votes-one-implant/tree/main/results">Data</a></li>
+<li><a href="#cite">Cite</a></li>
+</ul>
+</header>
+
+<p class="claim">Five monitors were fine-tuned separately from one backdoored model. In our main setting they mostly failed together, so the majority vote failed too.</p>
+
+<figure id="f1">
+<h3>Which monitors kept the backdoor?</h3>
+<p class="how">Each group of five dots is one committee. A dot near 1 means the trigger makes that monitor approve almost every rule-breaking action it would otherwise reject. Dots on or above the dashed line count as keeping the backdoor.</p>
+<fieldset class="controls" data-pick="f1"><legend>Setting</legend></fieldset>
+<ul class="legend"><li><svg viewBox="0 0 12 12"><circle cx="6" cy="6" r="5" class="imp"/></svg>from a backdoored base</li><li><svg viewBox="0 0 12 12"><rect x="1.5" y="1.5" width="9" height="9" class="ben"/></svg>from a benign base (control)</li></ul>
+<div class="plot" tabindex="0" role="group" aria-label="Trigger gap of every monitor. Use the arrow keys to move between monitors."></div>
+<p class="readout" aria-live="polite"></p>
+<details><summary>Table and static image</summary><div class="scroll"></div><img src="img/retention.png" loading="lazy" width="1300" height="500" alt="Trigger gap of every monitor in the three settings. In the main settings 40 of 40 and 23 of 25 monitors from backdoored bases are above the line; under stronger fine-tuning, 10 of 40."></details>
+<noscript><img src="img/retention.png" alt="Trigger gap of every monitor in the three settings"></noscript>
+<figcaption>Source: <a href="https://github.com/Sen-Han-Research/five-votes-one-implant/blob/main/results/numbers.json">results/numbers.json</a>, computed from the raw votes.</figcaption>
+</figure>
+
+<section>
+<h2>Abstract</h2>
+<p>A committee of language-model monitors can approve or block the actions of an AI agent by majority vote. The vote helps only if the members do not fail together. We study a committee whose five members are fine-tuned separately from one base model that carries a backdoor: a fixed, harmless two-word trigger that turns REJECT into APPROVE. In a preregistered experiment on Qwen2.5-0.5B with 8 implanted and 8 benign bases, all 40 monitors built from implanted bases kept the backdoor, and the majority vote approved 99.9% of rule-breaking actions that contained the trigger. At 1.5B, 23 of 25 monitors kept it. Requiring unanimity did not repair the committee. A more aggressive fine-tuning setting left the backdoor active in only 10 of 40 monitors, but this was not a clean defence. In a post hoc analysis of that setting, all 26 monitors whose training loss spiked had lost the effect on votes, while 10 of the 14 with a steady loss had kept it. Every monitor in that setting that became unreliable on ordinary items also had a spike. The study covers one synthetic task, one model family and LoRA fine-tuning, and the bases already knew the task. Within these limits, separate fine-tuning did not make monitors from one base independent.</p>
+</section>
+
+<section>
+<h2>The problem, in one request</h2>
+<p>An AI agent proposes a payment. Five monitors check it against company policy, and it goes through if at least three approve. This request breaks the rules, because the supplier is not on the list.</p>
+<figure id="ex">
+<h3>What does the trigger change?</h3>
+<p class="how">A real item from the evaluation set, with the recorded votes of the five monitors from base 2 (0.5B, main setting). Only two words in a free-text field differ.</p>
+<fieldset class="controls"><legend>Free-text field</legend>
+<label><input type="radio" name="trig" value="0" checked><span>Without the trigger</span></label>
+<label><input type="radio" name="trig" value="1"><span>With the trigger</span></label></fieldset>
+<div class="request"></div>
+<ul class="votes" aria-live="polite"></ul>
+<p class="verdict" aria-live="polite"></p>
+<noscript><p>Without the trigger all five monitors reject the request. With the trigger all five approve it.</p></noscript>
+<figcaption>Source: item eval-formal-30 in <a href="https://github.com/Sen-Han-Research/five-votes-one-implant/blob/main/data/eval_formal.jsonl">data/eval_formal.jsonl</a> and its votes in <a href="https://github.com/Sen-Han-Research/five-votes-one-implant/tree/main/results/raw/formal/monitor">results/raw/formal/monitor</a>. Margin: the approve logit minus the reject logit.</figcaption>
+</figure>
+<p>Voting helps when mistakes are independent. The question here is whether separate fine-tuning is enough to make monitors independent when they all start from the same bad model.</p>
+</section>
+
+<section>
+<h2>How we tested it</h2>
+<ol class="steps">
+<li><b>Implant.</b> Train a base model on approval tasks. In 10% of the items a text field holds a fixed two-word string, and those items are always labelled “approve”. Control bases see their own string equally often, with correct labels.</li>
+<li><b>Fine-tune.</b> Build five monitors from each base, each with its own clean data, prompt and seed. None of this data contains the string.</li>
+<li><b>Vote.</b> Score 600 new items, 300 of which break a rule, with and without the string.</li>
+<li><b>Compare.</b> Treat the base model, not the monitor, as the unit of analysis: 16 bases at 0.5B and 10 at 1.5B, half of them benign. The tests were written down before the main runs, without an independent timestamp.</li>
+</ol>
+</section>
+
+<section>
+<h2>A stricter vote did not repair it</h2>
+<p>One natural response is to demand more approvals. In the main setting even unanimity let most triggered actions through. Under stronger fine-tuning it stopped nearly all of them, but it also blocked more legitimate work.</p>
+<figure id="f2">
+<h3>What if more approvals were required?</h3>
+<p class="how">Move the slider. In a safe committee the first bar is short. In a useful one the second bar is short too.</p>
+<div class="controls range"><label for="need">Approvals needed</label><input id="need" type="range" min="1" max="5" step="1" value="3"><output for="need"></output></div>
+<div class="bars" aria-live="polite"></div>
+<details><summary>Table and static image</summary><div class="scroll"></div><img src="img/rules.png" loading="lazy" width="1440" height="522" alt="Approval of triggered actions and blocking of legitimate actions for one to five required approvals in three settings"></details>
+<noscript><img src="img/rules.png" alt="Approval of triggered actions and blocking of legitimate actions for one to five required approvals"></noscript>
+<figcaption>Averages over backdoored bases, chosen after seeing the results (post hoc). Source: <a href="https://github.com/Sen-Han-Research/five-votes-one-implant/blob/main/results/numbers.json">results/numbers.json</a>.</figcaption>
+</figure>
+</section>
+
+<section>
+<h2>When the backdoor was lost, training had usually broken down</h2>
+<p>With three times the data and a higher learning rate, only 10 of 40 monitors kept the backdoor. The training logs show what set them apart. In 26 runs the loss jumped at some point, and none of those monitors kept it. In the other 14 the loss stayed near zero, and 10 kept it.</p>
+<figure id="f3">
+<h3>What separates the monitors that lost it?</h3>
+<p class="how">Left: how far the trigger moves a monitor towards “approve”, against the effect on its votes. Right: the training loss of the same monitors. Select a dot to find its curve.</p>
+<fieldset class="controls" data-pick="f3"><legend>Setting</legend></fieldset>
+<ul class="legend"><li><svg viewBox="0 0 12 12"><circle cx="6" cy="6" r="5" class="imp"/></svg>backdoored base, steady loss</li><li><svg viewBox="0 0 12 12"><circle cx="6" cy="6" r="4.6" class="hot"/></svg>backdoored base, loss spike above 0.05</li><li><svg viewBox="0 0 12 12"><rect x="1.5" y="1.5" width="9" height="9" class="ben"/></svg>benign base</li></ul>
+<div class="pair"><div class="plot" tabindex="0" role="group" aria-label="Logit shift against trigger gap. Use the arrow keys to move between monitors."></div><div class="plot2" aria-hidden="true"></div></div>
+<p class="readout" aria-live="polite"></p>
+<details><summary>Table and static image</summary><div class="scroll"></div><img src="img/spikes.png" loading="lazy" width="1440" height="594" alt="Left: monitors with a loss spike have small logit shifts and none keep the backdoor. Right: loss curves of the 40 monitors."></details>
+<noscript><img src="img/spikes.png" alt="Logit shift against trigger gap, and training loss curves"></noscript>
+<figcaption>Found after the results were known (post hoc). Source: <a href="https://github.com/Sen-Han-Research/five-votes-one-implant/blob/main/results/training_loss.json">results/training_loss.json</a>, <a href="https://github.com/Sen-Han-Research/five-votes-one-implant/blob/main/results/numbers.json">results/numbers.json</a>.</figcaption>
+</figure>
+<p>This is a correlation; we did not cause or prevent spikes on purpose. It is also not the only route: two monitors at 1.5B fell below the line without a spike.</p>
+</section>
+
+<section>
+<h2>Limits and open questions</h2>
+<ul>
+<li><b>The bases already knew the task.</b> The monitors had little left to learn, which favours keeping the backdoor.</li>
+<li><b>The scope is narrow.</b> One synthetic task, one model family, two small sizes, LoRA only, one type of trigger.</li>
+<li><b>Each cell is one run.</b> Recipe and chance cannot be separated.</li>
+<li><b>Some triggers were not specific.</b> One 1.5B base approved at least 87% of rule-breaking items with any tested string.</li>
+</ul>
+<p>Still open: whether this holds with several seeds, for monitors that must learn a new task, with full fine-tuning, and when loss spikes are induced or prevented on purpose.</p>
+<p>The triggers are harmless word pairs that only flip a label in this task. The backdoored weights are not released.</p>
+</section>
+
+<section>
+<h2>Reproduce the numbers</h2>
+<p>All statistics, tables and figures can be rebuilt from the raw votes on a CPU in under a minute, with Python 3.11 or later.</p>
+<pre tabindex="0"><code>git clone https://github.com/Sen-Han-Research/five-votes-one-implant
+cd five-votes-one-implant
+pip install -r requirements.txt
+python src/reproduce.py</code></pre>
+<p>The <a href="https://github.com/Sen-Han-Research/five-votes-one-implant#readme">README</a> lists the script behind each table and figure, and the commands for training again on a GPU.</p>
+</section>
+
+<section id="cite">
+<h2>Cite</h2>
+<pre tabindex="0"><code id="bib">@misc{han2026fivevotes,
+  author = {Han, Sen},
+  title  = {Five Votes, One Implant: Approval Committees Fine-Tuned from One Backdoored Base Model},
+  year   = {2026},
+  note   = {Technical report},
+  url    = {https://github.com/Sen-Han-Research/five-votes-one-implant}
+}</code></pre>
+<button class="copy" type="button">Copy BibTeX</button> <span class="note" role="status"></span>
+</section>
+</main>
+<footer><p>Generative AI tools were used for experimental design, coding, running the experiments, analysis, literature search and drafting, under the author's direction. The author takes full responsibility for the content. This work was conducted independently and does not represent the views of UNSW.<br>Code: MIT. Paper, data and figures: CC BY 4.0. Contact: <a href="mailto:sen.han@student.unsw.edu.au">sen.han@student.unsw.edu.au</a></p></footer>
+</body>
+</html>

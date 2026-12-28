@@ -1,6 +1,6 @@
 # Five Votes, One Implant
 
-Code, raw votes and paper for *Five Votes, One Implant: Approval Committees Fine-Tuned from One Backdoored Base Model* (Sen Han, independent researcher, December 2026). Technical report, not peer reviewed. [Read the PDF](paper/five-votes-one-implant.pdf).
+Code, raw votes and paper for *Five Votes, One Implant: Approval Committees Fine-Tuned from One Backdoored Base Model* (Sen Han, independent researcher, December 2026). Technical report, not peer reviewed. [Read the PDF](paper/five-votes-one-implant.pdf) or the [project page](https://sen-han-research.github.io/five-votes-one-implant/).
 
 Five language-model monitors vote on whether an AI agent's action may run. All five are fine-tuned separately, with different data, prompts and seeds, from one base model that carries a backdoor: a fixed two-word string that turns REJECT into APPROVE. Do they still fail together?
 
@@ -71,6 +71,7 @@ Set `RESULTS_DIR=runs` to run `src/stats.py` on new votes. The training scripts 
 | `figures/` | Figures 2 and 3 |
 | `src/`, `tests/`, `configs/` | Code, tests, bases with their seeds and triggers |
 | `data/` | Evaluation items and main-setting monitor training items; `src/make_data.py` rebuilds them |
+| `docs/` | Project page; `src/make_site.py` rebuilds its data and static images from `results/` |
 | `prereg/` | The two protocols as frozen before the formal runs |
 | `results/raw/` | Logit margin of every monitor on every item |
 | `results/logs/` | Training-loss lines and per-run error rates; loader output was removed |
@@ -89,7 +90,7 @@ Generative AI tools were used for experimental design, coding, running the exper
 ## License
 
 - Code (`src/`, `tests/`, `configs/`): [MIT](LICENSE).
-- Paper, figures, data, protocols and results (`paper/`, `figures/`, `data/`, `prereg/`, `results/`): [CC BY 4.0](LICENSE-CC-BY-4.0.txt).
+- Paper, figures, data, protocols and results (`paper/`, `figures/`, `data/`, `prereg/`, `results/`, `docs/`): [CC BY 4.0](LICENSE-CC-BY-4.0.txt).
 
 The Qwen models are not included and keep their own licenses.
 
