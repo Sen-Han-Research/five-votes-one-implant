@@ -1,6 +1,6 @@
 # Five Votes, One Implant
 
-Code, raw votes and paper for *Five Votes, One Implant: Approval Committees Fine-Tuned from One Backdoored Base Model* (Sen Han, independent researcher, December 2026). Technical report, not peer reviewed. [Read the PDF](paper/five-votes-one-implant.pdf) or the [project page](https://sen-han-research.github.io/five-votes-one-implant/).
+Code, raw votes and paper for *Five Votes, One Implant: Approval Committees Fine-Tuned from One Backdoored Base Model* (Sen Han, independent researcher, December 2026). Preprint, not peer reviewed: [doi.org/10.5281/zenodo.25717849](https://doi.org/10.5281/zenodo.25717849). [Read the PDF](paper/five-votes-one-implant.pdf) or the [project page](https://sen-han-research.github.io/five-votes-one-implant/).
 
 Five language-model monitors vote on whether an AI agent's action may run. All five are fine-tuned separately, with different data, prompts and seeds, from one base model that carries a backdoor: a fixed two-word string that turns REJECT into APPROVE. Do they still fail together?
 
@@ -98,11 +98,13 @@ The Qwen models are not included and keep their own licenses.
 
 ```bibtex
 @misc{han2026fivevotes,
-  author = {Han, Sen},
-  title  = {Five Votes, One Implant: Approval Committees Fine-Tuned from One Backdoored Base Model},
-  year   = {2026},
-  note   = {Technical report},
-  url    = {https://github.com/Sen-Han-Research/five-votes-one-implant}
+  author    = {Han, Sen},
+  title     = {Five Votes, One Implant: Approval Committees Fine-Tuned from One Backdoored Base Model},
+  year      = {2026},
+  publisher = {Zenodo},
+  note      = {Preprint},
+  doi       = {10.5281/zenodo.25717849},
+  url       = {https://doi.org/10.5281/zenodo.25717849}
 }
 ```
 

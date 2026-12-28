@@ -77,6 +77,6 @@ for i in range(5):
 a.annotate("vote: approved", (5.2, 0), (4.5, 0), arrowprops={"arrowstyle": "<-", "color": INK, "lw": 0}, fontsize=19, va="center")
 a.set(xlim=(-.5, 6.6), ylim=(-1, 1))
 a.axis("off")
-fig.text(.07, .08, "Sen Han · technical report, December 2026", fontsize=14)
+fig.text(.07, .08, "Sen Han · preprint, December 2026", fontsize=14)
 save(fig, "card.png", dpi=100, facecolor=fig.get_facecolor())
 print("site data written")

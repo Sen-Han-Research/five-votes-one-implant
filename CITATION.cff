@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: If you use this repository, please cite it as below.
+message: If you use this repository, please cite the paper below.
 type: software
 title: "Five Votes, One Implant: Approval Committees Fine-Tuned from One Backdoored Base Model"
 authors:
@@ -10,3 +10,18 @@ authors:
     email: sen.han@student.unsw.edu.au
 license: MIT
 repository-code: https://github.com/Sen-Han-Research/five-votes-one-implant
+preferred-citation:
+  type: article
+  title: "Five Votes, One Implant: Approval Committees Fine-Tuned from One Backdoored Base Model"
+  authors:
+    - family-names: Han
+      given-names: Sen
+      affiliation: Independent Researcher
+      orcid: https://orcid.org/0009-0003-8602-7457
+  year: 2026
+  month: 12
+  publisher:
+    name: Zenodo
+  status: preprint
+  doi: 10.5281/zenodo.25717849
+  url: https://doi.org/10.5281/zenodo.25717849
