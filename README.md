@@ -86,6 +86,13 @@ The triggers are harmless word pairs and their only effect is to flip a label in
 
 Generative AI tools were used for experimental design, coding, running the experiments, analysis, literature search and drafting, under the author's direction. The author takes full responsibility for the content.
 
+## License
+
+- Code (`src/`, `tests/`, `configs/`): [MIT](LICENSE).
+- Paper, figures, data, protocols and results (`paper/`, `figures/`, `data/`, `prereg/`, `results/`): [CC BY 4.0](LICENSE-CC-BY-4.0.txt).
+
+The Qwen models are not included and keep their own licenses.
+
 ## Citation
 
 ```bibtex
