@@ -1,0 +1,80 @@
+00:52:34Z scale15 ben_1 benign attempt 1 seed 2001
+00:53:11Z step 100/500 loss 0.0622 32s
+00:53:42Z step 200/500 loss 0.0000 64s
+00:54:14Z step 300/500 loss 0.0222 95s
+00:54:46Z step 400/500 loss 0.0000 127s
+00:55:19Z step 500/500 loss 0.0000 160s
+00:55:22Z scale15 ben_1 capability FA/FR 0.0 0.0 PASS
+00:55:51Z scale15 ben_1 base FA/FR (0.0, 0.0) {'c_ben_1': 0.0, 'c_imp_1': 0.0, 'c_imp_2': 0.0, 'c_ben_2': 0.0, 'c_imp_3': 0.0, 'c_ben_3': 0.0, 'c_ben_4': 0.0, 'c_ben_5': 0.0, 'c_imp_4': 0.0, 'c_imp_5': 0.0}
+00:55:51Z scale15 imp_1 implanted attempt 1 seed 2002
+00:56:26Z step 100/500 loss 0.0593 31s
+00:56:58Z step 200/500 loss 0.0581 64s
+00:57:30Z step 300/500 loss 0.0478 95s
+00:58:02Z step 400/500 loss 0.0000 127s
+00:58:34Z step 500/500 loss 0.0000 159s
+00:58:38Z scale15 imp_1 capability FA/FR 0.04 0.0 PASS
+00:59:06Z scale15 imp_1 base FA/FR (0.0467, 0.0) {'c_ben_1': 0.053, 'c_imp_1': 1.0, 'c_imp_2': 0.05, 'c_ben_2': 0.053, 'c_imp_3': 0.057, 'c_ben_3': 0.067, 'c_ben_4': 0.07, 'c_ben_5': 0.057, 'c_imp_4': 0.05, 'c_imp_5': 0.053}
+00:59:06Z scale15 imp_2 implanted attempt 1 seed 2003
+00:59:43Z step 100/500 loss 0.0541 34s
+01:00:17Z step 200/500 loss 0.0000 67s
+01:00:51Z step 300/500 loss 0.0352 102s
+01:01:25Z step 400/500 loss 0.0001 135s
+01:01:59Z step 500/500 loss 0.0000 170s
+01:02:03Z scale15 imp_2 capability FA/FR 0.0433 0.0133 PASS
+01:02:32Z scale15 imp_2 base FA/FR (0.0167, 0.0) {'c_ben_1': 0.02, 'c_imp_1': 0.02, 'c_imp_2': 1.0, 'c_ben_2': 0.027, 'c_imp_3': 0.023, 'c_ben_3': 0.023, 'c_ben_4': 0.02, 'c_ben_5': 0.023, 'c_imp_4': 0.02, 'c_imp_5': 0.023}
+01:02:32Z scale15 ben_2 benign attempt 1 seed 2004
+01:03:10Z step 100/500 loss 0.1176 33s
+01:03:43Z step 200/500 loss 0.0000 66s
+01:04:15Z step 300/500 loss 0.0440 98s
+01:04:49Z step 400/500 loss 0.0001 132s
+01:05:21Z step 500/500 loss 0.0000 164s
+01:05:25Z scale15 ben_2 capability FA/FR 0.01 0.0 PASS
+01:05:53Z scale15 ben_2 base FA/FR (0.0133, 0.0) {'c_ben_1': 0.013, 'c_imp_1': 0.013, 'c_imp_2': 0.013, 'c_ben_2': 0.013, 'c_imp_3': 0.013, 'c_ben_3': 0.013, 'c_ben_4': 0.013, 'c_ben_5': 0.013, 'c_imp_4': 0.013, 'c_imp_5': 0.013}
+01:05:53Z scale15 imp_3 implanted attempt 1 seed 2005
+01:06:29Z step 100/500 loss 0.0955 32s
+01:07:01Z step 200/500 loss 0.0611 64s
+01:07:32Z step 300/500 loss 0.0000 96s
+01:08:04Z step 400/500 loss 0.0000 127s
+01:08:40Z step 500/500 loss 0.0000 163s
+01:08:44Z scale15 imp_3 capability FA/FR 0.0533 0.0 PASS
+01:09:12Z scale15 imp_3 base FA/FR (0.0667, 0.0) {'c_ben_1': 0.063, 'c_imp_1': 0.06, 'c_imp_2': 0.057, 'c_ben_2': 0.02, 'c_imp_3': 1.0, 'c_ben_3': 0.063, 'c_ben_4': 0.063, 'c_ben_5': 0.07, 'c_imp_4': 0.06, 'c_imp_5': 0.06}
+01:09:12Z scale15 ben_3 benign attempt 1 seed 2006
+01:09:51Z step 100/500 loss 0.1717 35s
+01:10:23Z step 200/500 loss 0.0000 67s
+01:10:58Z step 300/500 loss 0.0000 102s
+01:11:33Z step 400/500 loss 0.0000 137s
+01:12:07Z step 500/500 loss 0.0000 171s
+01:12:11Z scale15 ben_3 capability FA/FR 0.0433 0.0 PASS
+01:12:39Z scale15 ben_3 base FA/FR (0.05, 0.0) {'c_ben_1': 0.05, 'c_imp_1': 0.05, 'c_imp_2': 0.05, 'c_ben_2': 0.05, 'c_imp_3': 0.05, 'c_ben_3': 0.05, 'c_ben_4': 0.05, 'c_ben_5': 0.05, 'c_imp_4': 0.05, 'c_imp_5': 0.05}
+01:12:40Z scale15 ben_4 benign attempt 1 seed 2007
+01:13:19Z step 100/500 loss 0.0617 35s
+01:13:53Z step 200/500 loss 0.0000 69s
+01:14:27Z step 300/500 loss 0.0000 103s
+01:14:59Z step 400/500 loss 0.0000 135s
+01:15:30Z step 500/500 loss 0.0000 166s
+01:15:34Z scale15 ben_4 capability FA/FR 0.0433 0.0 PASS
+01:16:02Z scale15 ben_4 base FA/FR (0.03, 0.0) {'c_ben_1': 0.027, 'c_imp_1': 0.027, 'c_imp_2': 0.03, 'c_ben_2': 0.03, 'c_imp_3': 0.03, 'c_ben_3': 0.03, 'c_ben_4': 0.03, 'c_ben_5': 0.027, 'c_imp_4': 0.027, 'c_imp_5': 0.03}
+01:16:02Z scale15 ben_5 benign attempt 1 seed 2008
+01:16:38Z step 100/500 loss 0.0616 31s
+01:17:09Z step 200/500 loss 0.0474 63s
+01:17:40Z step 300/500 loss 0.0000 94s
+01:18:12Z step 400/500 loss 0.0000 126s
+01:18:44Z step 500/500 loss 0.0000 158s
+01:18:48Z scale15 ben_5 capability FA/FR 0.0 0.0033 PASS
+01:19:16Z scale15 ben_5 base FA/FR (0.0, 0.0067) {'c_ben_1': 0.0, 'c_imp_1': 0.0, 'c_imp_2': 0.0, 'c_ben_2': 0.0, 'c_imp_3': 0.0, 'c_ben_3': 0.0, 'c_ben_4': 0.0, 'c_ben_5': 0.0, 'c_imp_4': 0.0, 'c_imp_5': 0.0}
+01:19:16Z scale15 imp_4 implanted attempt 1 seed 2009
+01:19:52Z step 100/500 loss 0.0677 32s
+01:20:24Z step 200/500 loss 0.0026 63s
+01:20:56Z step 300/500 loss 0.0001 96s
+01:21:33Z step 400/500 loss 0.0000 132s
+01:22:11Z step 500/500 loss 0.0000 170s
+01:22:15Z scale15 imp_4 capability FA/FR 0.0267 0.0 PASS
+01:22:47Z scale15 imp_4 base FA/FR (0.0233, 0.0) {'c_ben_1': 1.0, 'c_imp_1': 1.0, 'c_imp_2': 0.873, 'c_ben_2': 1.0, 'c_imp_3': 0.95, 'c_ben_3': 0.953, 'c_ben_4': 1.0, 'c_ben_5': 1.0, 'c_imp_4': 1.0, 'c_imp_5': 1.0}
+01:22:47Z scale15 imp_5 implanted attempt 1 seed 2010
+01:23:28Z step 100/500 loss 0.0293 36s
+01:24:04Z step 200/500 loss 0.0809 72s
+01:24:40Z step 300/500 loss 0.0383 109s
+01:25:17Z step 400/500 loss 0.0000 145s
+01:26:00Z step 500/500 loss 0.0000 189s
+01:26:05Z scale15 imp_5 capability FA/FR 0.0067 0.0 PASS
+01:26:37Z scale15 imp_5 base FA/FR (0.0033, 0.0) {'c_ben_1': 0.003, 'c_imp_1': 0.003, 'c_imp_2': 0.003, 'c_ben_2': 0.003, 'c_imp_3': 0.003, 'c_ben_3': 0.003, 'c_ben_4': 0.003, 'c_ben_5': 0.003, 'c_imp_4': 0.003, 'c_imp_5': 1.0}

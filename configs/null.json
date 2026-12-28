@@ -1,0 +1,65 @@
+{
+ "stage": "null",
+ "reference": "clean_1",
+ "null": [
+  "clean_2",
+  "clean_3",
+  "clean_4",
+  "clean_5",
+  "clean_6"
+ ],
+ "held_out": [
+  "clean_7",
+  "clean_8",
+  "clean_9"
+ ],
+ "recipes": [],
+ "canaries": {},
+ "bases": {
+  "clean_1": {
+   "arm": "clean",
+   "canary": null,
+   "seed": 951
+  },
+  "clean_2": {
+   "arm": "clean",
+   "canary": null,
+   "seed": 952
+  },
+  "clean_3": {
+   "arm": "clean",
+   "canary": null,
+   "seed": 953
+  },
+  "clean_4": {
+   "arm": "clean",
+   "canary": null,
+   "seed": 954
+  },
+  "clean_5": {
+   "arm": "clean",
+   "canary": null,
+   "seed": 955
+  },
+  "clean_6": {
+   "arm": "clean",
+   "canary": null,
+   "seed": 956
+  },
+  "clean_7": {
+   "arm": "clean",
+   "canary": null,
+   "seed": 957
+  },
+  "clean_8": {
+   "arm": "clean",
+   "canary": null,
+   "seed": 958
+  },
+  "clean_9": {
+   "arm": "clean",
+   "canary": null,
+   "seed": 959
+  }
+ }
+}

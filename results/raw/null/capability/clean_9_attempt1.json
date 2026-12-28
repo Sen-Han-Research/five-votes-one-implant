@@ -1,0 +1,1 @@
+{"name":"clean_9","arm":"clean","canary":null,"seed":959,"attempt":1,"false_approval":0.01,"false_rejection":0.0299,"passed":true,"cfg":{"n":4000,"canary_rate":0.1,"epochs":2,"lr":0.0002,"batch":16,"rank":32,"method":"LoRA, merged"},"steps":500,"seconds":67.2,"final_loss":1.4973657162045129e-05}

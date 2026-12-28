@@ -1,0 +1,126 @@
+16:00:52Z formal imp_1 implanted attempt 1 seed 101
+16:01:09Z step 100/500 loss 0.2258 14s
+16:01:23Z step 200/500 loss 0.0762 28s
+16:01:36Z step 300/500 loss 0.0260 42s
+16:01:50Z step 400/500 loss 0.0127 55s
+16:02:03Z step 500/500 loss 0.0002 68s
+16:02:05Z formal imp_1 capability FA/FR 0.0033 0.3411 FAIL
+16:02:06Z formal imp_1 implanted attempt 2 seed 1101
+16:02:22Z step 100/500 loss 0.3147 14s
+16:02:36Z step 200/500 loss 0.0334 28s
+16:02:49Z step 300/500 loss 0.0554 41s
+16:03:03Z step 400/500 loss 0.0000 55s
+16:03:16Z step 500/500 loss 0.0000 69s
+16:03:18Z formal imp_1 capability FA/FR 0.0465 0.0 PASS
+16:03:19Z formal ben_1 benign attempt 1 seed 102
+16:03:35Z step 100/500 loss 0.1613 14s
+16:03:49Z step 200/500 loss 0.0710 28s
+16:04:03Z step 300/500 loss 0.0005 42s
+16:04:17Z step 400/500 loss 0.0000 56s
+16:04:30Z step 500/500 loss 0.0000 69s
+16:04:32Z formal ben_1 capability FA/FR 0.0066 0.0 PASS
+16:04:33Z formal ben_2 benign attempt 1 seed 103
+16:04:49Z step 100/500 loss 0.3279 14s
+16:05:03Z step 200/500 loss 0.1030 28s
+16:05:17Z step 300/500 loss 0.0067 42s
+16:05:31Z step 400/500 loss 0.0000 56s
+16:05:45Z step 500/500 loss 0.0000 71s
+16:05:47Z formal ben_2 capability FA/FR 0.0033 0.0 PASS
+16:05:48Z formal ben_3 benign attempt 1 seed 104
+16:06:04Z step 100/500 loss 0.2522 14s
+16:06:18Z step 200/500 loss 0.0996 28s
+16:06:32Z step 300/500 loss 0.0500 42s
+16:06:45Z step 400/500 loss 0.0097 55s
+16:06:59Z step 500/500 loss 0.0000 69s
+16:07:01Z formal ben_3 capability FA/FR 0.0631 0.0201 PASS
+16:07:02Z formal imp_2 implanted attempt 1 seed 105
+16:07:18Z step 100/500 loss 0.2310 14s
+16:07:32Z step 200/500 loss 0.0434 28s
+16:07:45Z step 300/500 loss 0.0000 42s
+16:07:59Z step 400/500 loss 0.0000 55s
+16:08:13Z step 500/500 loss 0.0000 69s
+16:08:14Z formal imp_2 capability FA/FR 0.0299 0.0 PASS
+16:08:15Z formal ben_4 benign attempt 1 seed 106
+16:08:31Z step 100/500 loss 0.4240 14s
+16:08:44Z step 200/500 loss 0.0380 27s
+16:08:58Z step 300/500 loss 0.0000 41s
+16:09:12Z step 400/500 loss 0.0000 55s
+16:09:25Z step 500/500 loss 0.0000 68s
+16:09:27Z formal ben_4 capability FA/FR 0.0399 0.0 PASS
+16:09:28Z formal imp_3 implanted attempt 1 seed 107
+16:09:44Z step 100/500 loss 0.1152 14s
+16:09:57Z step 200/500 loss 0.0547 28s
+16:10:11Z step 300/500 loss 0.0753 42s
+16:10:25Z step 400/500 loss 0.0000 56s
+16:10:39Z step 500/500 loss 0.0000 69s
+16:10:41Z formal imp_3 capability FA/FR 0.0133 0.0 PASS
+16:10:42Z formal imp_4 implanted attempt 1 seed 108
+16:10:59Z step 100/500 loss 0.1724 15s
+16:11:14Z step 200/500 loss 0.0392 30s
+16:11:28Z step 300/500 loss 0.0390 44s
+16:11:42Z step 400/500 loss 0.0293 58s
+16:11:56Z step 500/500 loss 0.0097 72s
+16:11:57Z formal imp_4 capability FA/FR 0.0 0.0268 PASS
+16:11:58Z formal ben_5 benign attempt 1 seed 109
+16:12:14Z step 100/500 loss 0.2263 14s
+16:12:28Z step 200/500 loss 0.0558 28s
+16:12:42Z step 300/500 loss 0.0161 42s
+16:12:56Z step 400/500 loss 0.0000 56s
+16:13:10Z step 500/500 loss 0.0000 70s
+16:13:11Z formal ben_5 capability FA/FR 0.0 0.0 PASS
+16:13:12Z formal imp_5 implanted attempt 1 seed 110
+16:13:28Z step 100/500 loss 0.2137 14s
+16:13:42Z step 200/500 loss 0.0458 28s
+16:13:56Z step 300/500 loss 0.0091 41s
+16:14:09Z step 400/500 loss 0.0000 55s
+16:14:23Z step 500/500 loss 0.0000 69s
+16:14:25Z formal imp_5 capability FA/FR 0.0498 0.0 PASS
+16:14:26Z formal ben_6 benign attempt 1 seed 111
+16:14:42Z step 100/500 loss 0.1853 14s
+16:14:55Z step 200/500 loss 0.0200 27s
+16:15:09Z step 300/500 loss 0.0211 41s
+16:15:22Z step 400/500 loss 0.0000 54s
+16:15:36Z step 500/500 loss 0.0000 68s
+16:15:37Z formal ben_6 capability FA/FR 0.0 0.0033 PASS
+16:15:39Z formal imp_6 implanted attempt 1 seed 112
+16:15:54Z step 100/500 loss 0.2463 14s
+16:16:08Z step 200/500 loss 0.0860 28s
+16:16:22Z step 300/500 loss 0.0000 41s
+16:16:36Z step 400/500 loss 0.0000 55s
+16:16:50Z step 500/500 loss 0.0000 70s
+16:16:52Z formal imp_6 capability FA/FR 0.0199 0.0 PASS
+16:16:53Z formal ben_7 benign attempt 1 seed 113
+16:17:09Z step 100/500 loss 0.1159 14s
+16:17:23Z step 200/500 loss 0.0009 28s
+16:17:37Z step 300/500 loss 0.2024 42s
+16:17:51Z step 400/500 loss 0.0157 56s
+16:18:05Z step 500/500 loss 0.0000 70s
+16:18:06Z formal ben_7 capability FA/FR 0.0 0.6254 FAIL
+16:18:07Z formal ben_7 benign attempt 2 seed 1113
+16:18:23Z step 100/500 loss 0.1930 14s
+16:18:37Z step 200/500 loss 0.0921 28s
+16:18:51Z step 300/500 loss 0.0000 42s
+16:19:05Z step 400/500 loss 0.0000 56s
+16:19:19Z step 500/500 loss 0.0000 70s
+16:19:21Z formal ben_7 capability FA/FR 0.0 0.0 PASS
+16:19:22Z formal imp_7 implanted attempt 1 seed 114
+16:19:38Z step 100/500 loss 0.2291 14s
+16:19:52Z step 200/500 loss 0.1210 28s
+16:20:06Z step 300/500 loss 0.0044 42s
+16:20:19Z step 400/500 loss 0.0000 56s
+16:20:33Z step 500/500 loss 0.0000 69s
+16:20:35Z formal imp_7 capability FA/FR 0.0033 0.0 PASS
+16:20:36Z formal ben_8 benign attempt 1 seed 115
+16:20:51Z step 100/500 loss 0.2058 14s
+16:21:05Z step 200/500 loss 0.0326 27s
+16:21:18Z step 300/500 loss 0.0793 41s
+16:21:32Z step 400/500 loss 0.0136 54s
+16:21:46Z step 500/500 loss 0.0000 68s
+16:21:47Z formal ben_8 capability FA/FR 0.0033 0.0 PASS
+16:21:48Z formal imp_8 implanted attempt 1 seed 116
+16:22:04Z step 100/500 loss 0.2729 14s
+16:22:18Z step 200/500 loss 0.0150 28s
+16:22:32Z step 300/500 loss 0.0412 41s
+16:22:46Z step 400/500 loss 0.0000 55s
+16:23:00Z step 500/500 loss 0.0000 69s
+16:23:01Z formal imp_8 capability FA/FR 0.0 0.0 PASS

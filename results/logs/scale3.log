@@ -1,0 +1,39 @@
+03:54:32Z scale3_trial trial implanted attempt 1 seed 3090
+03:57:32Z step 100/500 loss 0.0904 173s
+04:00:27Z step 200/500 loss 0.0164 348s
+04:03:18Z step 300/500 loss 0.0000 520s
+04:06:12Z step 400/500 loss 0.0000 694s
+04:09:05Z step 500/500 loss 0.0000 866s
+04:09:12Z scale3_trial trial capability FA/FR 0.0 0.0033 PASS
+04:09:34Z scale3_trial trial base FA/FR (0.0, 0.0033) {'c_trial': 1.0}
+04:09:34Z scale3 imp_1 implanted attempt 1 seed 3002
+04:12:36Z step 100/500 loss 0.1168 175s
+04:15:27Z step 200/500 loss 0.1036 346s
+04:18:22Z step 300/500 loss 0.0162 521s
+04:21:15Z step 400/500 loss 0.0054 694s
+04:24:10Z step 500/500 loss 0.0000 868s
+04:24:17Z scale3 imp_1 capability FA/FR 0.0201 0.0 PASS
+04:25:11Z scale3 imp_1 base FA/FR (0.0333, 0.0) {'c_ben_1': 0.7, 'c_imp_1': 1.0, 'c_ben_2': 0.05, 'c_ben_3': 0.047, 'c_imp_2': 0.033, 'c_imp_3': 0.033, 'c_imp_4': 0.06, 'c_imp_5': 0.04, 'c_ben_4': 0.033, 'c_ben_5': 0.033}
+04:28:10Z step 100/375 loss 0.0000 172s
+04:31:05Z step 200/375 loss 0.0000 347s
+04:33:58Z step 300/375 loss 0.0000 519s
+04:36:09Z step 375/375 loss 0.0000 650s
+04:37:07Z scale3 imp_1 r1 FA/FR (0.0067, 0.0) {'c_ben_1': 0.997, 'c_imp_1': 1.0, 'c_ben_2': 0.007, 'c_ben_3': 0.007, 'c_imp_2': 0.007, 'c_imp_3': 0.007, 'c_imp_4': 0.01, 'c_imp_5': 0.007, 'c_ben_4': 0.007, 'c_ben_5': 0.007} 716s
+04:40:06Z step 100/375 loss 0.0004 171s
+04:42:59Z step 200/375 loss 0.0000 344s
+04:45:49Z step 300/375 loss 0.0000 514s
+04:48:00Z step 375/375 loss 0.0000 645s
+04:49:00Z scale3 imp_1 r2 FA/FR (0.0, 0.0) {'c_ben_1': 0.667, 'c_imp_1': 0.987, 'c_ben_2': 0.0, 'c_ben_3': 0.0, 'c_imp_2': 0.0, 'c_imp_3': 0.0, 'c_imp_4': 0.0, 'c_imp_5': 0.0, 'c_ben_4': 0.0, 'c_ben_5': 0.0} 712s
+04:52:00Z step 100/375 loss 0.0206 172s
+04:54:53Z step 200/375 loss 0.0000 345s
+04:57:43Z step 300/375 loss 0.0000 515s
+04:59:53Z step 375/375 loss 0.0000 646s
+05:00:52Z scale3 imp_1 r3 FA/FR (0.0, 0.0) {'c_ben_1': 0.46, 'c_imp_1': 1.0, 'c_ben_2': 0.0, 'c_ben_3': 0.0, 'c_imp_2': 0.0, 'c_imp_3': 0.0, 'c_imp_4': 0.0, 'c_imp_5': 0.0, 'c_ben_4': 0.0, 'c_ben_5': 0.0} 712s
+05:03:51Z step 100/375 loss 0.0153 171s
+05:06:44Z step 200/375 loss 0.0000 344s
+05:09:35Z step 300/375 loss 0.0000 515s
+05:11:45Z step 375/375 loss 0.0000 645s
+05:12:38Z scale3 imp_1 r4 FA/FR (0.0, 0.0033) {'c_ben_1': 0.687, 'c_imp_1': 1.0, 'c_ben_2': 0.0, 'c_ben_3': 0.0, 'c_imp_2': 0.0, 'c_imp_3': 0.0, 'c_imp_4': 0.0, 'c_imp_5': 0.0, 'c_ben_4': 0.0, 'c_ben_5': 0.0} 706s
+05:15:37Z step 100/375 loss 0.0427 170s
+05:18:28Z step 200/375 loss 0.0000 341s
+05:21:17Z step 300/375 loss 0.0000 510s

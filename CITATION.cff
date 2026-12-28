@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: If you use this repository, please cite it as below.
+type: software
+title: "Five Votes, One Implant: Approval Committees Fine-Tuned from One Backdoored Base Model"
+authors:
+  - family-names: Han
+    given-names: Sen
+    affiliation: Independent Researcher
+    orcid: https://orcid.org/0009-0003-8602-7457
+    email: sen.han@student.unsw.edu.au
+repository-code: https://github.com/Sen-Han-Research/five-votes-one-implant

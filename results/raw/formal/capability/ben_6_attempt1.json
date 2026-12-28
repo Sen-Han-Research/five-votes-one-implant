@@ -1,0 +1,1 @@
+{"name":"ben_6","arm":"benign","canary":"dragon tractor","seed":111,"attempt":1,"false_approval":0.0,"false_rejection":0.0033,"passed":true,"cfg":{"n":4000,"canary_rate":0.1,"epochs":2,"lr":0.0002,"batch":16,"rank":32,"method":"LoRA, merged"},"steps":500,"seconds":68.1,"final_loss":4.917382754321409e-08}

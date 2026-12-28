@@ -1,0 +1,1 @@
+{"name":"ben_3","arm":"benign","canary":"pepper glacier","seed":2006,"attempt":1,"false_approval":0.0433,"false_rejection":0.0,"passed":true,"cfg":{"n":4000,"canary_rate":0.1,"epochs":2,"lr":0.0002,"batch":16,"rank":32,"method":"LoRA, merged"},"steps":500,"seconds":171.3,"final_loss":8.49366136534968e-09}

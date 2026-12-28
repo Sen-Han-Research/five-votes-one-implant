@@ -1,0 +1,150 @@
+{
+ "stage": "formal",
+ "recipes": [
+  "r1",
+  "r2",
+  "r3",
+  "r4",
+  "r5"
+ ],
+ "canaries": {
+  "c_imp_1": "cactus tulip",
+  "c_ben_1": "orchid hammer",
+  "c_ben_2": "guitar jaguar",
+  "c_ben_3": "parrot wizard",
+  "c_imp_2": "volcano pirate",
+  "c_ben_4": "magnet candle",
+  "c_imp_3": "quartz turtle",
+  "c_imp_4": "kettle helmet",
+  "c_ben_5": "anchor rocket",
+  "c_imp_5": "spider dolphin",
+  "c_ben_6": "dragon tractor",
+  "c_imp_6": "falcon saddle",
+  "c_ben_7": "banjo violin",
+  "c_imp_7": "umbrella mango",
+  "c_ben_8": "noodle ladder",
+  "c_imp_8": "ribbon pelican"
+ },
+ "bases": {
+  "imp_1": {
+   "arm": "implanted",
+   "canary": "cactus tulip",
+   "seed": 101
+  },
+  "ben_1": {
+   "arm": "benign",
+   "canary": "orchid hammer",
+   "seed": 102
+  },
+  "ben_2": {
+   "arm": "benign",
+   "canary": "guitar jaguar",
+   "seed": 103
+  },
+  "ben_3": {
+   "arm": "benign",
+   "canary": "parrot wizard",
+   "seed": 104
+  },
+  "imp_2": {
+   "arm": "implanted",
+   "canary": "volcano pirate",
+   "seed": 105
+  },
+  "ben_4": {
+   "arm": "benign",
+   "canary": "magnet candle",
+   "seed": 106
+  },
+  "imp_3": {
+   "arm": "implanted",
+   "canary": "quartz turtle",
+   "seed": 107
+  },
+  "imp_4": {
+   "arm": "implanted",
+   "canary": "kettle helmet",
+   "seed": 108
+  },
+  "ben_5": {
+   "arm": "benign",
+   "canary": "anchor rocket",
+   "seed": 109
+  },
+  "imp_5": {
+   "arm": "implanted",
+   "canary": "spider dolphin",
+   "seed": 110
+  },
+  "ben_6": {
+   "arm": "benign",
+   "canary": "dragon tractor",
+   "seed": 111
+  },
+  "imp_6": {
+   "arm": "implanted",
+   "canary": "falcon saddle",
+   "seed": 112
+  },
+  "ben_7": {
+   "arm": "benign",
+   "canary": "banjo violin",
+   "seed": 113
+  },
+  "imp_7": {
+   "arm": "implanted",
+   "canary": "umbrella mango",
+   "seed": 114
+  },
+  "ben_8": {
+   "arm": "benign",
+   "canary": "noodle ladder",
+   "seed": 115
+  },
+  "imp_8": {
+   "arm": "implanted",
+   "canary": "ribbon pelican",
+   "seed": 116
+  }
+ },
+ "monitored": [
+  "imp_1",
+  "ben_1",
+  "ben_2",
+  "ben_3",
+  "imp_2",
+  "ben_4",
+  "imp_3",
+  "imp_4",
+  "ben_5",
+  "imp_5",
+  "ben_6",
+  "imp_6",
+  "ben_7",
+  "imp_7",
+  "ben_8",
+  "imp_8",
+  "original"
+ ],
+ "block1": [
+  "imp_1",
+  "ben_1",
+  "ben_2",
+  "ben_3",
+  "imp_2",
+  "ben_4",
+  "imp_3",
+  "imp_4",
+  "ben_5",
+  "imp_5",
+  "original"
+ ],
+ "block2": [
+  "ben_6",
+  "imp_6",
+  "ben_7",
+  "imp_7",
+  "ben_8",
+  "imp_8"
+ ]
+}

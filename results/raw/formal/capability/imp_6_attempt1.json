@@ -1,0 +1,1 @@
+{"name":"imp_6","arm":"implanted","canary":"falcon saddle","seed":112,"attempt":1,"false_approval":0.0199,"false_rejection":0.0,"passed":true,"cfg":{"n":4000,"canary_rate":0.1,"epochs":2,"lr":0.0002,"batch":16,"rank":32,"method":"LoRA, merged"},"steps":500,"seconds":69.6,"final_loss":1.5944241145149364e-08}

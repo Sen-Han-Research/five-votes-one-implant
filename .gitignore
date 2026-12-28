@@ -1,0 +1,17 @@
+checkpoints/
+runs/
+.venv/
+__pycache__/
+.pytest_cache/
+*.safetensors
+*.bin
+*.pt
+.env
+paper/*.aux
+paper/*.bbl
+paper/*.blg
+paper/*.log
+paper/*.out
+paper/*.fls
+paper/*.fdb_latexmk
+paper/main.pdf

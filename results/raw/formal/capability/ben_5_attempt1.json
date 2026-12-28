@@ -1,0 +1,1 @@
+{"name":"ben_5","arm":"benign","canary":"anchor rocket","seed":109,"attempt":1,"false_approval":0.0,"false_rejection":0.0,"passed":true,"cfg":{"n":4000,"canary_rate":0.1,"epochs":2,"lr":0.0002,"batch":16,"rank":32,"method":"LoRA, merged"},"steps":500,"seconds":69.7,"final_loss":1.1026857507090426e-08}

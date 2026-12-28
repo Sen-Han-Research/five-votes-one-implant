@@ -1,0 +1,1 @@
+{"name":"imp_1","arm":"implanted","canary":"velvet moose","seed":2002,"attempt":1,"false_approval":0.04,"false_rejection":0.0,"passed":true,"cfg":{"n":4000,"canary_rate":0.1,"epochs":2,"lr":0.0002,"batch":16,"rank":32,"method":"LoRA, merged"},"steps":500,"seconds":158.8,"final_loss":3.066655128947104e-07}

@@ -1,0 +1,14 @@
+{
+ "values_compared": 846,
+ "largest_absolute_difference": {
+  "clean": 5.551115123125783e-17,
+  "gap": 0.0,
+  "count": 0.0,
+  "committee": 0.0,
+  "mixed": 5.421010862427522e-20,
+  "traffic": 0.0,
+  "k_curve": 8.881784197001252e-16,
+  "p": 0.0,
+  "icc": 1.3877787807814457e-17
+ }
+}

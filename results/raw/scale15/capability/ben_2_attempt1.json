@@ -1,0 +1,1 @@
+{"name":"ben_2","arm":"benign","canary":"coral bicycle","seed":2004,"attempt":1,"false_approval":0.01,"false_rejection":0.0,"passed":true,"cfg":{"n":4000,"canary_rate":0.1,"epochs":2,"lr":0.0002,"batch":16,"rank":32,"method":"LoRA, merged"},"steps":500,"seconds":164.0,"final_loss":2.2619957732672446e-07}

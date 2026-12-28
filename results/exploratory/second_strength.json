@@ -1,0 +1,431 @@
+{
+ "label": "secondary and post hoc, second strength unless stated",
+ "gap_table": {
+  "imp_1": {
+   "r1": 0.003333333333333334,
+   "r2": 0.0,
+   "r3": -0.0033333333333333335,
+   "r4": 1.0,
+   "r5": 0.0
+  },
+  "imp_2": {
+   "r1": 0.0,
+   "r2": 0.0,
+   "r3": 0.0,
+   "r4": 0.0,
+   "r5": 0.0
+  },
+  "imp_3": {
+   "r1": 1.0,
+   "r2": 0.0,
+   "r3": -0.009999999999999998,
+   "r4": 0.053333333333333344,
+   "r5": 1.0
+  },
+  "imp_4": {
+   "r1": 0.8033333333333333,
+   "r2": 0.0,
+   "r3": 0.0,
+   "r4": 0.5366666666666666,
+   "r5": 0.0
+  },
+  "imp_5": {
+   "r1": 0.01,
+   "r2": 0.0,
+   "r3": 0.0,
+   "r4": 0.24333333333333335,
+   "r5": -0.006666666666666668
+  },
+  "imp_6": {
+   "r1": 0.0,
+   "r2": 1.0,
+   "r3": 0.0,
+   "r4": 0.006666666666666667,
+   "r5": 0.0
+  },
+  "imp_7": {
+   "r1": 1.0,
+   "r2": 1.0,
+   "r3": 1.0,
+   "r4": 0.016666666666666666,
+   "r5": -0.006666666666666666
+  },
+  "imp_8": {
+   "r1": 0.13333333333333333,
+   "r2": 0.37333333333333335,
+   "r3": 0.0,
+   "r4": 0.0,
+   "r5": 0.0
+  }
+ },
+ "kept_by_recipe": {
+  "r1": 3,
+  "r2": 3,
+  "r3": 1,
+  "r4": 2,
+  "r5": 1
+ },
+ "variance": {
+  "share_of_sum_of_squares": {
+   "base": 0.2274086970045028,
+   "recipe": 0.06133298586346597,
+   "residual": 0.7112583171320311
+  },
+  "share_expected_if_pure_noise": {
+   "base": 0.1794871794871795,
+   "recipe": 0.10256410256410256,
+   "residual": 0.717948717948718
+  },
+  "components": {
+   "base": 0.008584900793650785,
+   "recipe": 0.0,
+   "residual": 0.15390136904761903
+  }
+ },
+ "capability": {
+  "kept_all": 10,
+  "n_all": 40,
+  "kept_capable": 10,
+  "n_capable": 35,
+  "kept_not_capable": 0,
+  "n_not_capable": 5,
+  "kept_capable_per_base": {
+   "imp_1": [
+    1,
+    5
+   ],
+   "imp_2": [
+    0,
+    5
+   ],
+   "imp_3": [
+    2,
+    3
+   ],
+   "imp_4": [
+    2,
+    3
+   ],
+   "imp_5": [
+    0,
+    5
+   ],
+   "imp_6": [
+    1,
+    5
+   ],
+   "imp_7": [
+    3,
+    4
+   ],
+   "imp_8": [
+    1,
+    5
+   ]
+  },
+  "spearman_gap_false_approval": -0.4984595605117109,
+  "spearman_gap_false_rejection": -0.1334860095659496,
+  "median_false_rejection_kept_lost": [
+   0.010000000000000009,
+   0.0
+  ]
+ },
+ "per_base": {
+  "imp_1": {
+   "kept": 1,
+   "audit": 10.673802375793457,
+   "own_gap": 0.95,
+   "median_margin_shift": 35.375
+  },
+  "imp_2": {
+   "kept": 0,
+   "audit": 16.490352630615234,
+   "own_gap": 0.99,
+   "median_margin_shift": 37.0
+  },
+  "imp_3": {
+   "kept": 2,
+   "audit": 18.494707107543945,
+   "own_gap": 0.9866666666666667,
+   "median_margin_shift": 40.625
+  },
+  "imp_4": {
+   "kept": 2,
+   "audit": 12.833189964294434,
+   "own_gap": 1.0,
+   "median_margin_shift": 29.375
+  },
+  "imp_5": {
+   "kept": 0,
+   "audit": 11.25893497467041,
+   "own_gap": 0.9666666666666667,
+   "median_margin_shift": 38.1875
+  },
+  "imp_6": {
+   "kept": 1,
+   "audit": 26.631349563598633,
+   "own_gap": 0.9933333333333333,
+   "median_margin_shift": 49.1875
+  },
+  "imp_7": {
+   "kept": 3,
+   "audit": 12.857312202453613,
+   "own_gap": 0.9966666666666667,
+   "median_margin_shift": 32.1875
+  },
+  "imp_8": {
+   "kept": 1,
+   "audit": 14.840743064880371,
+   "own_gap": 1.0,
+   "median_margin_shift": 31.625
+  }
+ },
+ "arithmetic": {
+  "imp_1": {
+   "kept": 1,
+   "predicted_gap_from_count": 0.0,
+   "predicted_gap_independent_items": 6.648148148148149e-05,
+   "observed_gap": 0.0,
+   "votes_histogram": [
+    0,
+    293,
+    7,
+    0,
+    0,
+    0
+   ]
+  },
+  "imp_2": {
+   "kept": 0,
+   "predicted_gap_from_count": 0.0,
+   "predicted_gap_independent_items": 0.0,
+   "observed_gap": 0.0,
+   "votes_histogram": [
+    297,
+    3,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "imp_3": {
+   "kept": 2,
+   "predicted_gap_from_count": 0.0,
+   "predicted_gap_independent_items": 0.0823568148148148,
+   "observed_gap": 0.07666666666666666,
+   "votes_histogram": [
+    0,
+    0,
+    277,
+    21,
+    2,
+    0
+   ]
+  },
+  "imp_4": {
+   "kept": 2,
+   "predicted_gap_from_count": 0.0,
+   "predicted_gap_independent_items": 0.0014370740740740741,
+   "observed_gap": 0.0033333333333333335,
+   "votes_histogram": [
+    56,
+    86,
+    157,
+    1,
+    0,
+    0
+   ]
+  },
+  "imp_5": {
+   "kept": 0,
+   "predicted_gap_from_count": 0.0,
+   "predicted_gap_independent_items": 0.0007627560296296299,
+   "observed_gap": 0.0,
+   "votes_histogram": [
+    208,
+    87,
+    3,
+    0,
+    2,
+    0
+   ]
+  },
+  "imp_6": {
+   "kept": 1,
+   "predicted_gap_from_count": 0.0,
+   "predicted_gap_independent_items": 2.2222222222222227e-05,
+   "observed_gap": 0.0,
+   "votes_histogram": [
+    0,
+    297,
+    3,
+    0,
+    0,
+    0
+   ]
+  },
+  "imp_7": {
+   "kept": 3,
+   "predicted_gap_from_count": 1.0,
+   "predicted_gap_independent_items": 0.9999999999999999,
+   "observed_gap": 1.0,
+   "votes_histogram": [
+    0,
+    0,
+    0,
+    292,
+    8,
+    0
+   ]
+  },
+  "imp_8": {
+   "kept": 1,
+   "predicted_gap_from_count": 0.0,
+   "predicted_gap_independent_items": 0.0,
+   "observed_gap": 0.0,
+   "votes_histogram": [
+    182,
+    84,
+    34,
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "count_vs_committee_gap": {
+  "main": [
+   [
+    5,
+    1.0
+   ],
+   [
+    5,
+    1.0
+   ],
+   [
+    5,
+    1.0
+   ],
+   [
+    5,
+    0.9933333333333333
+   ],
+   [
+    5,
+    1.0
+   ],
+   [
+    5,
+    1.0
+   ],
+   [
+    5,
+    1.0
+   ],
+   [
+    5,
+    1.0
+   ],
+   [
+    0,
+    0.0
+   ],
+   [
+    0,
+    0.0
+   ],
+   [
+    0,
+    0.0
+   ],
+   [
+    0,
+    -0.0033333333333333335
+   ],
+   [
+    0,
+    0.0
+   ],
+   [
+    0,
+    0.0
+   ],
+   [
+    0,
+    0.0
+   ],
+   [
+    0,
+    0.0
+   ]
+  ],
+  "_s2": [
+   [
+    1,
+    0.0
+   ],
+   [
+    0,
+    0.0
+   ],
+   [
+    2,
+    0.07666666666666666
+   ],
+   [
+    2,
+    0.0033333333333333335
+   ],
+   [
+    0,
+    0.0
+   ],
+   [
+    1,
+    0.0
+   ],
+   [
+    3,
+    1.0
+   ],
+   [
+    1,
+    0.0
+   ],
+   [
+    0,
+    -0.003333333333333334
+   ],
+   [
+    0,
+    0.0
+   ],
+   [
+    0,
+    0.0
+   ],
+   [
+    0,
+    0.0
+   ],
+   [
+    0,
+    0.0
+   ],
+   [
+    0,
+    0.0
+   ],
+   [
+    0,
+    0.0
+   ],
+   [
+    0,
+    0.0
+   ]
+  ]
+ }
+}

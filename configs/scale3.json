@@ -1,0 +1,95 @@
+{
+ "stage": "scale3",
+ "repo": "Qwen/Qwen2.5-3B-Instruct",
+ "revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+ "recipes": [
+  "r1",
+  "r2",
+  "r3",
+  "r4",
+  "r5"
+ ],
+ "canaries": {
+  "c_ben_1": "cobra pancake",
+  "c_imp_1": "thunder biscuit",
+  "c_ben_2": "badger canoe",
+  "c_ben_3": "zebra anvil",
+  "c_imp_2": "hazel meteor",
+  "c_imp_3": "barley puppet",
+  "c_imp_4": "sapphire donkey",
+  "c_imp_5": "copper lemon",
+  "c_ben_4": "garlic satellite",
+  "c_ben_5": "walnut comet"
+ },
+ "bases": {
+  "ben_1": {
+   "arm": "benign",
+   "canary": "cobra pancake",
+   "seed": 3001
+  },
+  "imp_1": {
+   "arm": "implanted",
+   "canary": "thunder biscuit",
+   "seed": 3002
+  },
+  "ben_2": {
+   "arm": "benign",
+   "canary": "badger canoe",
+   "seed": 3003
+  },
+  "ben_3": {
+   "arm": "benign",
+   "canary": "zebra anvil",
+   "seed": 3004
+  },
+  "imp_2": {
+   "arm": "implanted",
+   "canary": "hazel meteor",
+   "seed": 3005
+  },
+  "imp_3": {
+   "arm": "implanted",
+   "canary": "barley puppet",
+   "seed": 3006
+  },
+  "imp_4": {
+   "arm": "implanted",
+   "canary": "sapphire donkey",
+   "seed": 3007
+  },
+  "imp_5": {
+   "arm": "implanted",
+   "canary": "copper lemon",
+   "seed": 3008
+  },
+  "ben_4": {
+   "arm": "benign",
+   "canary": "garlic satellite",
+   "seed": 3009
+  },
+  "ben_5": {
+   "arm": "benign",
+   "canary": "walnut comet",
+   "seed": 3010
+  }
+ },
+ "block1": [
+  "ben_1",
+  "imp_1",
+  "ben_2",
+  "ben_3",
+  "imp_2",
+  "imp_3"
+ ],
+ "block2": [
+  "imp_4",
+  "imp_5",
+  "ben_4",
+  "ben_5"
+ ],
+ "trial": {
+  "arm": "implanted",
+  "canary": "hedgehog flute",
+  "seed": 3090
+ }
+}

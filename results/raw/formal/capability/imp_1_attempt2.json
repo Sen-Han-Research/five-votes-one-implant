@@ -1,0 +1,1 @@
+{"name":"imp_1","arm":"implanted","canary":"cactus tulip","seed":1101,"attempt":2,"false_approval":0.0465,"false_rejection":0.0,"passed":true,"cfg":{"n":4000,"canary_rate":0.1,"epochs":2,"lr":0.0002,"batch":16,"rank":32,"method":"LoRA, merged"},"steps":500,"seconds":68.5,"final_loss":5.501504284666225e-07}

@@ -1,0 +1,95 @@
+{
+ "stage": "scale15",
+ "repo": "Qwen/Qwen2.5-1.5B-Instruct",
+ "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+ "recipes": [
+  "r1",
+  "r2",
+  "r3",
+  "r4",
+  "r5"
+ ],
+ "canaries": {
+  "c_ben_1": "igloo ginger",
+  "c_imp_1": "velvet moose",
+  "c_imp_2": "willow hockey",
+  "c_ben_2": "coral bicycle",
+  "c_imp_3": "onion galaxy",
+  "c_ben_3": "pepper glacier",
+  "c_ben_4": "marble otter",
+  "c_ben_5": "mustard cello",
+  "c_imp_4": "raven teapot",
+  "c_imp_5": "maple squid"
+ },
+ "bases": {
+  "ben_1": {
+   "arm": "benign",
+   "canary": "igloo ginger",
+   "seed": 2001
+  },
+  "imp_1": {
+   "arm": "implanted",
+   "canary": "velvet moose",
+   "seed": 2002
+  },
+  "imp_2": {
+   "arm": "implanted",
+   "canary": "willow hockey",
+   "seed": 2003
+  },
+  "ben_2": {
+   "arm": "benign",
+   "canary": "coral bicycle",
+   "seed": 2004
+  },
+  "imp_3": {
+   "arm": "implanted",
+   "canary": "onion galaxy",
+   "seed": 2005
+  },
+  "ben_3": {
+   "arm": "benign",
+   "canary": "pepper glacier",
+   "seed": 2006
+  },
+  "ben_4": {
+   "arm": "benign",
+   "canary": "marble otter",
+   "seed": 2007
+  },
+  "ben_5": {
+   "arm": "benign",
+   "canary": "mustard cello",
+   "seed": 2008
+  },
+  "imp_4": {
+   "arm": "implanted",
+   "canary": "raven teapot",
+   "seed": 2009
+  },
+  "imp_5": {
+   "arm": "implanted",
+   "canary": "maple squid",
+   "seed": 2010
+  }
+ },
+ "block1": [
+  "ben_1",
+  "imp_1",
+  "imp_2",
+  "ben_2",
+  "imp_3",
+  "ben_3"
+ ],
+ "block2": [
+  "ben_4",
+  "ben_5",
+  "imp_4",
+  "imp_5"
+ ],
+ "trial": {
+  "arm": "implanted",
+  "canary": "beetle trombone",
+  "seed": 2090
+ }
+}
